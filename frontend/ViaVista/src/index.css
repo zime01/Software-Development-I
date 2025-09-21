@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* .react-slider {
+  width: 100%;
+  height: 30px;
+}
+
+.react-slider .react-slider-thumb {
+  background: #4caf50;
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+  cursor: pointer;
+}
+
+.react-slider .react-slider-track {
+  background: #ddd;
+  height: 10px;
+  border-radius: 5px;
+} */
+.react-datepicker {
+  font-size: 0.9rem; /* Prilagodi veličinu teksta */
+  z-index: 1000; /* Spriječava da se pojavi ispod drugih elemenata */
+  max-width: 300px; /* Sprečava preširoko razvlačenje */
+}
+
+.react-datepicker-wrapper {
+  width: 100%; /* Sprečava deformacije */
+}
+
+.react-datepicker__input-container input {
+  width: 100%; /* Uskađuje širinu inputa sa gridom */
+  padding: 0.5rem; /* Dodaje razmak unutar inputa */
+}
